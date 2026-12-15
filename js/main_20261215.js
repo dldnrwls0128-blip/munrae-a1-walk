@@ -564,7 +564,7 @@ for (const [x, y] of COR_DL) { const s = new THREE.SpotLight(0xffe6c4, 1, 0, 0.6
 // 실시간 거울 반사 (고품질 모드)
 const mirrors = [];
 function addMirror(w, h, pos, rotY) {
-  const r = new Reflector(new THREE.PlaneGeometry(w / 1000, h / 1000), { clipBias: 0.003, textureWidth: 768, textureHeight: Math.round(768 * h / w), color: 0xc9cccc });
+  const r = new Reflector(new THREE.PlaneGeometry(w / 1000, h / 1000), { clipBias: 0.003, textureWidth: QUALITY === 'high' ? 768 : 384, textureHeight: Math.round((QUALITY === 'high' ? 768 : 384) * h / w), color: 0xc9cccc });
   r.position.copy(pos); r.rotation.y = rotY; r.visible = false; scene.add(r); mirrors.push(r);
 }
 addMirror(450 - 30, 980 - 30, W2(X0 + 13.5, VC, 1410), Math.PI / 2);
@@ -629,7 +629,7 @@ function setupQuality() {
   sun.shadow.map?.dispose(); sun.shadow.map = null; sun.shadow.mapSize.set(high ? 2048 : 1024, high ? 2048 : 1024);
   lights.down[1].castShadow = lights.down[2].castShadow = high;
   for (const l of lowHide) l.visible = high;
-  for (const r of mirrors) r.visible = high;
+  for (const r of mirrors) r.visible = true;   // 거울은 두 모드 모두 실시간 반사 (화면에 보일 때만 렌더)
   for (const m of matCache.values()) m.needsUpdate = true;
   composer?.dispose?.();
   composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType }));
