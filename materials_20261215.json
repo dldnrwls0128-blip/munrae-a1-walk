@@ -1,0 +1,424 @@
+{
+ "_comment": "마감 재질 설정 (가정). 색 기준 = A1A2타입_평입면도_CH2400_현관단차100_A색상통일_20261214.pdf 범례(색 = VR 기준). 텍스처 = Poly Haven CC0 + 절차 생성(타일·카펫). 마감 확정 시 이 파일의 color/tex만 바꾸면 됨.",
+ "textures": {
+  "floor": "laminate_floor_02 (Poly Haven, CC0)",
+  "veneer": "oak_veneer_01 (Poly Haven, CC0)",
+  "linen": "rough_linen (Poly Haven, CC0)",
+  "boucle": "wool_boucle (Poly Haven, CC0)",
+  "poplin": "stretch_poplin (Poly Haven, CC0)",
+  "waffle": "waffle_pique_cotton (Poly Haven, CC0)",
+  "sheer": "terlenka (Poly Haven, CC0)",
+  "plaster": "grey_plaster_02 (Poly Haven, CC0)",
+  "tile600": "절차 생성 600×600 줄눈 2.5",
+  "tile300": "절차 생성 300×600",
+  "tilewall": "절차 생성 300×600 벽",
+  "carpet": "절차 생성 루프 카펫"
+ },
+ "materials": {
+  "wall": {
+   "label": "벽 IW-240 세도나",
+   "color": "#EEEBE5",
+   "rough": 0.85,
+   "tex": "linen",
+   "scale": 0.45,
+   "normalScale": 0.25,
+   "albedoTex": false
+  },
+  "panelE": {
+   "label": "동측 판넬",
+   "color": "#EEEBE5",
+   "rough": 0.85,
+   "tex": "linen",
+   "scale": 0.45,
+   "normalScale": 0.25,
+   "albedoTex": false
+  },
+  "ceil": {
+   "label": "천장 도장",
+   "color": "#F4F2EE",
+   "rough": 0.9,
+   "tex": "plaster",
+   "scale": 1.2,
+   "normalScale": 0.15,
+   "albedoTex": false
+  },
+  "floor": {
+   "label": "FL-01 마루",
+   "color": "#E4D8C6",
+   "rough": 0.5,
+   "tex": "floor",
+   "scale": 1.6,
+   "normalScale": 0.5,
+   "envI": 1
+  },
+  "entTile": {
+   "label": "현관 타일 600 (가정)",
+   "color": "#D3CEC6",
+   "rough": 0.4,
+   "tex": "tile600",
+   "scale": 1.2,
+   "normalScale": 0.6
+  },
+  "furn": {
+   "label": "FU-01 붙박이 가구",
+   "color": "#E9D5BC",
+   "rough": 0.5,
+   "tex": "veneer",
+   "scale": 0.9,
+   "normalScale": 0.3
+  },
+  "furnH": {
+   "label": "FU-01 가구 문판",
+   "color": "#E6D1B6",
+   "rough": 0.45,
+   "tex": "veneer",
+   "scale": 0.9,
+   "normalScale": 0.3
+  },
+  "headboard": {
+   "label": "UP-01 헤드보드 내추럴 오크",
+   "color": "#C49A68",
+   "rough": 0.45,
+   "tex": "veneer",
+   "scale": 0.8,
+   "normalScale": 0.35
+  },
+  "bedbase": {
+   "label": "침대 하부",
+   "color": "#E0C8A8",
+   "rough": 0.6,
+   "tex": "veneer",
+   "scale": 0.8,
+   "normalScale": 0.3
+  },
+  "doorOak": {
+   "label": "현관문 내추럴 오크 (가정)",
+   "color": "#C9A574",
+   "rough": 0.45,
+   "tex": "veneer",
+   "scale": 1,
+   "normalScale": 0.35
+  },
+  "doorFrame": {
+   "label": "문틀 (가정)",
+   "color": "#A88858",
+   "rough": 0.45,
+   "tex": "veneer",
+   "scale": 1,
+   "normalScale": 0.3
+  },
+  "bathDoor": {
+   "label": "욕실문 세도나",
+   "color": "#EEEBE5",
+   "rough": 0.7,
+   "tex": "linen",
+   "scale": 0.45,
+   "normalScale": 0.2,
+   "albedoTex": false
+  },
+  "top": {
+   "label": "TP-01 상판 라이트 스톤",
+   "color": "#EBE7DE",
+   "rough": 0.3,
+   "tex": "plaster",
+   "scale": 0.8,
+   "normalScale": 0.05
+  },
+  "runner": {
+   "label": "러너 그레이지",
+   "color": "#C8B69C",
+   "rough": 0.95,
+   "tex": "linen",
+   "scale": 0.3,
+   "normalScale": 0.6
+  },
+  "stool": {
+   "label": "스툴·의자 부클레",
+   "color": "#D9C7AC",
+   "rough": 1,
+   "tex": "boucle",
+   "scale": 0.25,
+   "normalScale": 0.8
+  },
+  "linen": {
+   "label": "침구",
+   "color": "#F7F5F0",
+   "rough": 0.95,
+   "tex": "poplin",
+   "scale": 0.25,
+   "normalScale": 0.5
+  },
+  "pillow": {
+   "label": "베개",
+   "color": "#F4F1EA",
+   "rough": 0.95,
+   "tex": "waffle",
+   "scale": 0.2,
+   "normalScale": 0.6
+  },
+  "curtain": {
+   "label": "암막 커튼 (가정)",
+   "color": "#D8CFC2",
+   "rough": 0.95,
+   "tex": "linen",
+   "scale": 0.35,
+   "normalScale": 0.6
+  },
+  "sheer": {
+   "label": "쉬어 커튼 (가정)",
+   "color": "#F3EFE8",
+   "rough": 0.9,
+   "tex": "sheer",
+   "scale": 0.3,
+   "normalScale": 0.3,
+   "transparent": true,
+   "opacity": 0.82,
+   "double": true
+  },
+  "tileBath": {
+   "label": "FL-03 욕실 타일 600 그레이지",
+   "color": "#D4D0C8",
+   "rough": 0.35,
+   "tex": "tile600",
+   "scale": 1.2,
+   "normalScale": 0.6
+  },
+  "tileShower": {
+   "label": "샤워 바닥 300×600",
+   "color": "#CBC6BD",
+   "rough": 0.45,
+   "tex": "tile300",
+   "scale": 1.2,
+   "normalScale": 0.6
+  },
+  "tileWall": {
+   "label": "욕실 벽 타일 300×600 (가정)",
+   "color": "#E2DED6",
+   "rough": 0.25,
+   "tex": "tilewall",
+   "scale": 1.2,
+   "normalScale": 0.5
+  },
+  "porcelain": {
+   "label": "위생도기",
+   "color": "#F7F7F4",
+   "rough": 0.12
+  },
+  "chrome": {
+   "label": "크롬",
+   "color": "#D0D0D0",
+   "rough": 0.12,
+   "metal": 1
+  },
+  "steel": {
+   "label": "스테인리스",
+   "color": "#BDBDBA",
+   "rough": 0.3,
+   "metal": 0.9
+  },
+  "brass": {
+   "label": "벽부등 브론즈",
+   "color": "#A88A5E",
+   "rough": 0.35,
+   "metal": 1
+  },
+  "mirror": {
+   "label": "거울",
+   "color": "#F4F6F6",
+   "rough": 0.02,
+   "metal": 1,
+   "envI": 1
+  },
+  "black": {
+   "label": "블랙",
+   "color": "#151515",
+   "rough": 0.35
+  },
+  "screen": {
+   "label": "TV 화면",
+   "color": "#08090B",
+   "rough": 0.12
+  },
+  "induction": {
+   "label": "인덕션 유리",
+   "color": "#0C0C0D",
+   "rough": 0.08
+  },
+  "washer": {
+   "label": "세탁건조기",
+   "color": "#F1F0EC",
+   "rough": 0.3
+  },
+  "glassDark": {
+   "label": "도어 유리",
+   "color": "#2B2F33",
+   "rough": 0.05,
+   "metal": 0.2
+  },
+  "glass": {
+   "label": "창 유리",
+   "color": "#E8F0F2",
+   "rough": 0.02,
+   "transparent": true,
+   "opacity": 0.1
+  },
+  "glassShower": {
+   "label": "샤워 고정유리",
+   "color": "#E3EEF0",
+   "rough": 0.02,
+   "transparent": true,
+   "opacity": 0.14
+  },
+  "winFrame": {
+   "label": "창호 프레임 (가정)",
+   "color": "#A9A193",
+   "rough": 0.45,
+   "metal": 0.3
+  },
+  "joint": {
+   "label": "줄눈",
+   "color": "#8A857B",
+   "rough": 0.7
+  },
+  "gold": {
+   "label": "T몰딩",
+   "color": "#B8924F",
+   "rough": 0.3,
+   "metal": 1
+  },
+  "bin": {
+   "label": "휴지통",
+   "color": "#C9C4BB",
+   "rough": 0.55
+  },
+  "kettle": {
+   "label": "전기포트",
+   "color": "#F1EFEA",
+   "rough": 0.35
+  },
+  "garment": {
+   "label": "가운 (가정)",
+   "color": "#F2EFE9",
+   "rough": 1,
+   "tex": "waffle",
+   "scale": 0.2,
+   "normalScale": 0.6
+  },
+  "led": {
+   "label": "LED 3000K",
+   "color": "#FFE2B8",
+   "rough": 0.5,
+   "emissive": "#FFD39A",
+   "emissiveI": 6
+  },
+  "ledDim": {
+   "label": "다운라이트 렌즈",
+   "color": "#FFFFFF",
+   "rough": 0.3,
+   "emissive": "#FFF1DD",
+   "emissiveI": 8
+  },
+  "corWall": {
+   "label": "복도 벽 (보닥 직물 계열, 가정)",
+   "color": "#D9CCB8",
+   "rough": 0.9,
+   "tex": "linen",
+   "scale": 0.35,
+   "normalScale": 0.5
+  },
+  "carpet": {
+   "label": "복도 카펫 (가정)",
+   "color": "#A89C88",
+   "rough": 1,
+   "tex": "carpet",
+   "scale": 0.6,
+   "normalScale": 0.8
+  },
+  "corCeil": {
+   "label": "복도 천장",
+   "color": "#F1EFEA",
+   "rough": 0.9,
+   "tex": "plaster",
+   "scale": 1.2,
+   "normalScale": 0.15,
+   "albedoTex": false
+  },
+  "skirting": {
+   "label": "걸레받이 오크 (가정)",
+   "color": "#C9A574",
+   "rough": 0.45,
+   "tex": "veneer",
+   "scale": 1,
+   "normalScale": 0.3
+  },
+  "evSteel": {
+   "label": "엘리베이터 스테인리스",
+   "color": "#B4B4B2",
+   "rough": 0.25,
+   "metal": 1
+  },
+  "fireDoor": {
+   "label": "방화문",
+   "color": "#8C8C89",
+   "rough": 0.5,
+   "metal": 0.4
+  },
+  "plate": {
+   "label": "객실 번호판",
+   "color": "#2A2622",
+   "rough": 0.4
+  }
+ },
+ "presets": {
+  "A 기본 (도면 색상)": {},
+  "웜 월넛 (가정)": {
+   "furn": "#6A5240",
+   "furnH": "#5A4636",
+   "headboard": "#5A4636",
+   "bedbase": "#5A4636",
+   "doorOak": "#5A4636",
+   "doorFrame": "#4A3829",
+   "floor": "#C9B8A0",
+   "runner": "#8F7F6C",
+   "stool": "#B59A7A"
+  },
+  "라이트 그레이 (가정)": {
+   "wall": "#E7E6E2",
+   "panelE": "#E7E6E2",
+   "bathDoor": "#E7E6E2",
+   "furn": "#E4E0D8",
+   "furnH": "#DEDAD1",
+   "headboard": "#B9B1A4",
+   "bedbase": "#D3CEC5",
+   "floor": "#D8D1C6",
+   "doorOak": "#CFC7BA",
+   "doorFrame": "#AFA79A",
+   "runner": "#8E8A84",
+   "stool": "#C9C4BB",
+   "top": "#F0EFEC"
+  }
+ },
+ "lighting": {
+  "exposure": 0.75,
+  "day": {
+   "sun": 30,
+   "windowFill": 3.2,
+   "sky": 1.4,
+   "down": 7,
+   "led": 0.6,
+   "corridor": 3.5,
+   "bgIntensity": 1.6,
+   "skyCapture": 1
+  },
+  "night": {
+   "sun": 0,
+   "windowFill": 0.03,
+   "sky": 0.02,
+   "down": 14,
+   "led": 1,
+   "corridor": 3.5,
+   "bgIntensity": 0.02
+  },
+  "envScale": 0.55
+ }
+}

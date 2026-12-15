@@ -1,5 +1,5 @@
 {
- "_comment": "마감 재질 설정 (가정). 색 기준 = A1A2타입_평입면도_CH2400_현관단차100_A색상통일_20261214.pdf 범례(색 = VR 기준). 텍스처 = Poly Haven CC0 + 절차 생성(타일·카펫). 마감 확정 시 이 파일의 color/tex만 바꾸면 됨.",
+ "_comment": "마감 재질 설정 (가정). 색 기준 = A1A2타입_평입면도_CH2400_현관단차100_A색상통일_20261214.pdf 범례(색 = VR 기준). 텍스처 = Poly Haven CC0 + 절차 생성(타일·카펫). 마감 확정 시 이 파일의 color/tex만 바꾸면 됨. v20261215b: 복도 개정(회색 데코타일·직물 벽지·오크 포털) 추가. 이전 설정 백업 materials_20261215.json.",
  "textures": {
   "floor": "laminate_floor_02 (Poly Haven, CC0)",
   "veneer": "oak_veneer_01 (Poly Haven, CC0)",
@@ -12,7 +12,9 @@
   "tile600": "절차 생성 600×600 줄눈 2.5",
   "tile300": "절차 생성 300×600",
   "tilewall": "절차 생성 300×600 벽",
-  "carpet": "절차 생성 루프 카펫"
+  "carpet": "절차 생성 루프 카펫",
+  "deco": "절차 생성 회색 데코타일(LVT) 450×900 (가정), oak_veneer_01 결 사용",
+  "fabric": "절차 생성 직물 벽지 (rough_linen + stretch_poplin, Poly Haven CC0 기반)"
  },
  "materials": {
   "wall": {
@@ -319,12 +321,12 @@
    "emissiveI": 8
   },
   "corWall": {
-   "label": "복도 벽 (보닥 직물 계열, 가정)",
-   "color": "#D9CCB8",
-   "rough": 0.9,
-   "tex": "linen",
-   "scale": 0.35,
-   "normalScale": 0.5
+   "label": "복도 벽 웜 베이지 직물 벽지 (참고 이미지 기준, 가정)",
+   "color": "#E6DACA",
+   "rough": 0.92,
+   "tex": "fabric",
+   "scale": 0.5,
+   "normalScale": 0.6
   },
   "carpet": {
    "label": "복도 카펫 (가정)",
@@ -335,8 +337,8 @@
    "normalScale": 0.8
   },
   "corCeil": {
-   "label": "복도 천장",
-   "color": "#F1EFEA",
+   "label": "복도 천장 웜 화이트",
+   "color": "#F3EFE8",
    "rough": 0.9,
    "tex": "plaster",
    "scale": 1.2,
@@ -344,11 +346,11 @@
    "albedoTex": false
   },
   "skirting": {
-   "label": "걸레받이 오크 (가정)",
-   "color": "#C9A574",
+   "label": "복도 걸레받이 라이트 오크 (가정)",
+   "color": "#DCC4A2",
    "rough": 0.45,
    "tex": "veneer",
-   "scale": 1,
+   "scale": 1.0,
    "normalScale": 0.3
   },
   "evSteel": {
@@ -367,6 +369,50 @@
    "label": "객실 번호판",
    "color": "#2A2622",
    "rough": 0.4
+  },
+  "deco": {
+   "label": "복도 바닥 회색 데코타일 450×900 (가정)",
+   "color": "#B4B6B7",
+   "rough": 0.4,
+   "tex": "deco",
+   "scale": 1.8,
+   "normalScale": 0.35,
+   "envI": 1.0
+  },
+  "corOak": {
+   "label": "복도 도어 포털·루버 라이트 오크 (가정)",
+   "color": "#DCBE96",
+   "rough": 0.45,
+   "tex": "veneer",
+   "scale": 1.0,
+   "normalScale": 0.35
+  },
+  "corDoor": {
+   "label": "복도 객실문 라이트 오크 (가정)",
+   "color": "#E2C6A0",
+   "rough": 0.45,
+   "tex": "veneer",
+   "scale": 1.0,
+   "normalScale": 0.35
+  },
+  "slatGap": {
+   "label": "루버 홈",
+   "color": "#6E5A42",
+   "rough": 0.7
+  },
+  "stepLight": {
+   "label": "스텝등 렌즈 (3000K 가정)",
+   "color": "#FFF0DA",
+   "rough": 0.3,
+   "emissive": "#FFD9A8",
+   "emissiveI": 3.0
+  },
+  "corDown": {
+   "label": "복도 다운라이트 렌즈 (3000K 가정)",
+   "color": "#FFFFFF",
+   "rough": 0.3,
+   "emissive": "#FFE6C4",
+   "emissiveI": 6.0
   }
  },
  "presets": {
@@ -380,7 +426,10 @@
    "doorFrame": "#4A3829",
    "floor": "#C9B8A0",
    "runner": "#8F7F6C",
-   "stool": "#B59A7A"
+   "stool": "#B59A7A",
+   "corOak": "#5A4636",
+   "corDoor": "#6A5240",
+   "skirting": "#5A4636"
   },
   "라이트 그레이 (가정)": {
    "wall": "#E7E6E2",
@@ -395,7 +444,11 @@
    "doorFrame": "#AFA79A",
    "runner": "#8E8A84",
    "stool": "#C9C4BB",
-   "top": "#F0EFEC"
+   "top": "#F0EFEC",
+   "corOak": "#CFC7BA",
+   "corDoor": "#D8D2C7",
+   "skirting": "#CFC7BA",
+   "corWall": "#D9D7D2"
   }
  },
  "lighting": {
@@ -406,7 +459,7 @@
    "sky": 1.4,
    "down": 7,
    "led": 0.6,
-   "corridor": 3.5,
+   "corridor": 1.0,
    "bgIntensity": 1.6,
    "skyCapture": 1
   },
@@ -416,9 +469,16 @@
    "sky": 0.02,
    "down": 14,
    "led": 1,
-   "corridor": 3.5,
+   "corridor": 1.0,
    "bgIntensity": 0.02
   },
-  "envScale": 0.55
+  "envScale": 0.55,
+  "corridor": {
+   "kelvin": 3000,
+   "_note": "복도 조명 = 천장 매입 다운라이트 + 벽 하부 스텝등만 (사용자 pt1683u). 3000K 가정",
+   "down": 46,
+   "step": 1.8,
+   "lowBoost": 1.25
+  }
  }
 }
